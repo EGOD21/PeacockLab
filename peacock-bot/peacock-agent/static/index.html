@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Peacock Bot</title>
+</head>
+<body>
+  <h1>Peacock Bot</h1>
+  <textarea id="prompt" rows="8" cols="80" placeholder="Describe your geometry..."></textarea>
+  <br><br>
+  <button onclick="generateSpec()">Generate Spec</button>
+  <button onclick="generateAndRun()">Generate and Run</button>
+  <pre id="output"></pre>
+
+  <script>
+    async function generateSpec() {
+      const prompt = document.getElementById("prompt").value;
+      const response = await fetch("/generate", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({ prompt })
+      });
+      const data = await response.json();
+      document.getElementById("output").textContent = JSON.stringify(data, null, 2);
+    }
+
+    async function generateAndRun() {
+      const prompt = document.getElementById("prompt").value;
+      const response = await fetch("/generate-and-run", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({ prompt })
+      });
+      const data = await response.json();
+      document.getElementById("output").textContent = JSON.stringify(data, null, 2);
+    }
+  </script>
+</body>
+</html>

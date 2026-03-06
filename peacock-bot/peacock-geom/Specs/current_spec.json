@@ -1,0 +1,10 @@
+{
+  "partType": "tower",
+  "mainLengthMm": 180,
+  "mainRadiusMm": 16,
+  "outletCount": 0,
+  "outletSpacingMm": 0,
+  "outletLengthMm": 0,
+  "outletRadiusMm": 0,
+  "capEnds": true
+}

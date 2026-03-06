@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "mdNTrKVn6CM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ellio\\Documents\\PeacockLab\\peacock-bot\\peacock-geom\\peacock-geom.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ellio\\.nuget\\packages\\picogk\\1.7.7.5\\picogk.1.7.7.5.nupkg.sha512"
+  ],
+  "logs": []
+}
